@@ -1,0 +1,3818 @@
+{
+  "environment": "Spin Version 6.5.2 -- 6 December 2019\nApple clang version 21.0.0 (clang-2100.1.1.101)",
+  "problem": "",
+  "results": [
+    {
+      "id": "1.1/never",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "p ложно с начала и навсегда: событий нет.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.1/once_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального нуля происходит одно событие, затем p навсегда ложно.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.1/once_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Единственное событие происходит в начальном состоянии.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.1/twice_separated",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два события разделены состоянием с p=0.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.1/twice_adjacent",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два соседних состояния с p=1 считаются двумя отдельными событиями по заданию.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.1/twice_from_initial",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Первое событие происходит сразу, второе в следующем состоянии.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.1/twice_initial_and_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Первое событие в начальном состоянии, второе после паузы.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.1/three_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Три события допустимы, поскольку требуется не менее двух.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.1/periodic_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Цикл 1,0 повторяется бесконечно: событий бесконечно много.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.1/always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "p истинно в каждом состоянии, поэтому события происходят в каждый момент.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.1/becomes_always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы p навсегда истинно: в бесконечном продолжении есть как минимум два события.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/never",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Событий нет: ноль удовлетворяет ограничению не более двух.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/once_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Происходит одно событие после начального нуля, затем событий нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/once_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Одно событие в начальном состоянии допустимо; второго не требуется.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/twice_separated",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два события с паузой, после второго p навсегда ложно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/twice_adjacent",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два соседних состояния с p=1 допустимы: это ровно два события.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/twice_from_initial",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "События в начальный и следующий моменты, затем вечный ноль.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/twice_initial_and_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Первое событие сразу, второе после паузы, третьего нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.2/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три события с паузами нарушают ограничение на количество.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\nt=4: p=0 (prefix[4])\nt=5: p=1 (prefix[5])\n"
+    },
+    {
+      "id": "1.2/three_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три соседних состояния с p=1 считаются тремя событиями и запрещены.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=1 (prefix[2])\nt=3: p=1 (prefix[3])\n"
+    },
+    {
+      "id": "1.2/three_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три события подряд, начиная с начального состояния, также запрещены.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=1 (prefix[2])\n"
+    },
+    {
+      "id": "1.2/delayed_third",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Пауза после второго события не отменяет запрет: третье событие нельзя даже позже.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=1 (prefix[2])\nt=3: p=0 (prefix[3])\nt=4: p=0 (prefix[4])\nt=5: p=0 (prefix[5])\nt=6: p=0 (prefix[6])\nt=7: p=1 (prefix[7])\n"
+    },
+    {
+      "id": "1.2/periodic_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Цикл 1,0 повторяется бесконечно: третье событие наступит на третьем повторении.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (loop[0])\nt=2: p=0 (loop[1])\nt=3: p=1 (loop[0])\nt=4: p=0 (loop[1])\nt=5: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.2/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "p истинно в каждый момент: это бесконечно много отдельных событий, а не одно.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (loop[0])\nt=2: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.2/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начальной паузы p навсегда истинно; в продолжении произойдёт больше двух событий.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=1 (loop[0])\nt=3: p=1 (loop[0])\nt=4: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.2/two_then_periodic",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В префиксе уже два события, а цикл с единицей добавляет третье и последующие.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\nt=4: p=0 (loop[0])\nt=5: p=0 (loop[1])\nt=6: p=1 (loop[2])\n"
+    },
+    {
+      "id": "1.3/never",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Событий нет: условие не более двух выполнено, но не менее двух нарушено.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.3/once_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Одно событие после паузы недостаточно: второе не наступит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.3/once_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Событие в начальном состоянии учитывается, но второго события нет.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.3/twice_separated",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Ровно два события с паузой и бесконечными нулями после второго.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.3/twice_adjacent",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два соседних состояния с p=1 считаются двумя отдельными событиями и допускаются.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.3/twice_from_initial",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Ровно два события в начальный и следующий моменты, затем событий больше нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.3/twice_initial_and_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Первое событие происходит сразу, второе после паузы, третьего нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.3/delayed_second",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Долгая конечная пауза между первым и вторым событиями допустима: срока для второго нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.3/both_events_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба события происходят после начальной паузы и разделены паузой; всего их ровно два.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.3/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три события удовлетворяют не менее двух, но нарушают не более двух.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\nt=4: p=0 (prefix[4])\nt=5: p=1 (prefix[5])\n"
+    },
+    {
+      "id": "1.3/three_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три соседних состояния с p=1 означают три события, поэтому точное количество нарушено.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=1 (prefix[2])\nt=3: p=1 (prefix[3])\n"
+    },
+    {
+      "id": "1.3/three_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три события подряд, включая начальный момент, не являются ровно двумя.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=1 (prefix[2])\n"
+    },
+    {
+      "id": "1.3/delayed_third",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Третье событие запрещено даже после долгой конечной паузы.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=1 (prefix[2])\nt=3: p=0 (prefix[3])\nt=4: p=0 (prefix[4])\nt=5: p=0 (prefix[5])\nt=6: p=0 (prefix[6])\nt=7: p=1 (prefix[7])\n"
+    },
+    {
+      "id": "1.3/periodic_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Цикл с единицей порождает бесконечно много событий, а не ровно два.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (loop[0])\nt=2: p=0 (loop[1])\nt=3: p=1 (loop[0])\nt=4: p=0 (loop[1])\nt=5: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.3/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Постоянная истинность p означает событие в каждый момент: всего событий бесконечно много.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (loop[0])\nt=2: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.3/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы начинаются события в каждый момент; условие не более двух нарушается.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=1 (loop[0])\nt=3: p=1 (loop[0])\nt=4: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.3/two_then_periodic",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два события в префиксе не дают успеха, если продолжение содержит третье и последующие.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\nt=4: p=0 (loop[0])\nt=5: p=0 (loop[1])\nt=6: p=1 (loop[2])\n"
+    },
+    {
+      "id": "1.4/never",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "p ложно с начала и навсегда: ни одного события не произойдёт.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\n    --- начало цикла контрпримера ---\nt=1: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.4/once_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Событие в начальном состоянии уже выполняет требование; повторение не требуется.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/once_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля событие происходит один раз, затем p навсегда ложно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/once_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Долгая конечная пауза перед единственным событием допустима: срока для события нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/twice_separated",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два события с паузой допустимы, поскольку верхней границы количества нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/twice_adjacent",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два соседних события также удовлетворяют требованию хотя бы одного.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/three_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Три события разрешены: формула не означает ровно одно событие.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/periodic_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Повторяющийся цикл 1,0 содержит событие и порождает бесконечно много наступлений.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/event_only_in_loop",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В префиксе событий нет, но в цикле после двух нулей появляется единица; этого достаточно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "p истинно уже в начале и в каждый последующий момент: свойство выполнено.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.4/becomes_always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начальной паузы p навсегда истинно; первое такое состояние выполняет требование.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.5/never",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "p ложно с начала и навсегда; событий нет. Ноль или одно событие удовлетворяет ограничению.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.5/never_long_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Конечный префикс и многосоставный цикл содержат только нули; событий нет. Ноль или одно событие удовлетворяет ограничению.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.5/once_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Ровно одно событие в начальном состоянии, затем p навсегда ложно. Ноль или одно событие удовлетворяет ограничению.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.5/once_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Одно событие после начального нуля, повторений нет. Ноль или одно событие удовлетворяет ограничению.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.5/once_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Единственное событие происходит после долгой конечной паузы. Ноль или одно событие удовлетворяет ограничению.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.5/twice_separated",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два отдельных события с паузой, затем вечные нули. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\n"
+    },
+    {
+      "id": "1.5/twice_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два соседних состояния с p=1 считаются двумя событиями. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=1 (prefix[2])\n"
+    },
+    {
+      "id": "1.5/twice_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два события подряд, первое уже в начальном состоянии. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (prefix[1])\n"
+    },
+    {
+      "id": "1.5/delayed_second",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального события и долгой паузы наступает второе событие. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=0 (prefix[3])\nt=4: p=0 (prefix[4])\nt=5: p=0 (prefix[5])\nt=6: p=1 (prefix[6])\n"
+    },
+    {
+      "id": "1.5/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три события с паузами. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\n"
+    },
+    {
+      "id": "1.5/periodic_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Цикл 1,0 даёт бесконечно много событий. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (loop[0])\nt=2: p=0 (loop[1])\nt=3: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.5/event_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В префиксе событий нет, но единица в цикле повторяется бесконечно. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=0 (loop[0])\nt=4: p=0 (loop[1])\nt=5: p=1 (loop[2])\nt=6: p=0 (loop[3])\nt=7: p=0 (loop[0])\nt=8: p=0 (loop[1])\nt=9: p=1 (loop[2])\n"
+    },
+    {
+      "id": "1.5/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "p истинно в каждый момент; это бесконечно много событий, а не одно. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.5/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начальной паузы p навсегда истинно; событий бесконечно много. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=1 (loop[0])\nt=3: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.5/first_then_periodic",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Первое событие происходит сразу, следующие возникают в повторяющемся цикле. Повторное событие нарушает ограничение не более одного раза.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (loop[0])\nt=2: p=0 (loop[1])\nt=3: p=1 (loop[2])\n"
+    },
+    {
+      "id": "1.6/never",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "p ложно с начала и навсегда; событий нет. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: p=0 (loop[0])\n"
+    },
+    {
+      "id": "1.6/never_long_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Конечный префикс и многосоставный цикл содержат только нули; событий нет. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=0 (prefix[2])\n    --- начало цикла контрпримера ---\nt=3: p=0 (loop[0])\nt=4: p=0 (loop[1])\n"
+    },
+    {
+      "id": "1.6/once_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Ровно одно событие в начальном состоянии, затем p навсегда ложно. Единственное событие выполняет обе части условия точно один раз.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.6/once_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Одно событие после начального нуля, повторений нет. Единственное событие выполняет обе части условия точно один раз.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.6/once_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Единственное событие происходит после долгой конечной паузы. Единственное событие выполняет обе части условия точно один раз.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.6/twice_separated",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два отдельных события с паузой, затем вечные нули. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\n"
+    },
+    {
+      "id": "1.6/twice_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два соседних состояния с p=1 считаются двумя событиями. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=1 (prefix[2])\n"
+    },
+    {
+      "id": "1.6/twice_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два события подряд, первое уже в начальном состоянии. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (prefix[1])\n"
+    },
+    {
+      "id": "1.6/delayed_second",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального события и долгой паузы наступает второе событие. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=0 (prefix[3])\nt=4: p=0 (prefix[4])\nt=5: p=0 (prefix[5])\nt=6: p=1 (prefix[6])\n"
+    },
+    {
+      "id": "1.6/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три события с паузами. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=1 (prefix[3])\n"
+    },
+    {
+      "id": "1.6/periodic_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Цикл 1,0 даёт бесконечно много событий. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (loop[0])\nt=2: p=0 (loop[1])\nt=3: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.6/event_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В префиксе событий нет, но единица в цикле повторяется бесконечно. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=0 (loop[0])\nt=4: p=0 (loop[1])\nt=5: p=1 (loop[2])\nt=6: p=0 (loop[3])\nt=7: p=0 (loop[0])\nt=8: p=0 (loop[1])\nt=9: p=1 (loop[2])\n"
+    },
+    {
+      "id": "1.6/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "p истинно в каждый момент; это бесконечно много событий, а не одно. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.6/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начальной паузы p навсегда истинно; событий бесконечно много. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=1 (loop[0])\nt=3: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.6/first_then_periodic",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Первое событие происходит сразу, следующие возникают в повторяющемся цикле. Ноль событий или любое повторение не удовлетворяет условию точно один раз.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\nt=1: p=0 (loop[0])\nt=2: p=0 (loop[1])\nt=3: p=1 (loop[2])\n"
+    },
+    {
+      "id": "1.7/never",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "p ложно с начала и навсегда; событий нет. Отсутствие событий удовлетворяет требованию никогда.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.7/never_long_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Конечный префикс и многосоставный цикл содержат только нули; событий нет. Отсутствие событий удовлетворяет требованию никогда.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "1.7/once_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Ровно одно событие в начальном состоянии, затем p навсегда ложно. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\n"
+    },
+    {
+      "id": "1.7/once_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Одно событие после начального нуля, повторений нет. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\n"
+    },
+    {
+      "id": "1.7/once_delayed",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Единственное событие происходит после долгой конечной паузы. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=0 (prefix[3])\nt=4: p=0 (prefix[4])\nt=5: p=0 (prefix[5])\nt=6: p=1 (prefix[6])\n"
+    },
+    {
+      "id": "1.7/twice_separated",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два отдельных события с паузой, затем вечные нули. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\n"
+    },
+    {
+      "id": "1.7/twice_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два соседних состояния с p=1 считаются двумя событиями. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\n"
+    },
+    {
+      "id": "1.7/twice_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два события подряд, первое уже в начальном состоянии. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\n"
+    },
+    {
+      "id": "1.7/delayed_second",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального события и долгой паузы наступает второе событие. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\n"
+    },
+    {
+      "id": "1.7/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три события с паузами. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (prefix[1])\n"
+    },
+    {
+      "id": "1.7/periodic_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Цикл 1,0 даёт бесконечно много событий. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.7/event_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В префиксе событий нет, но единица в цикле повторяется бесконечно. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=0 (prefix[2])\nt=3: p=0 (loop[0])\nt=4: p=0 (loop[1])\nt=5: p=1 (loop[2])\n"
+    },
+    {
+      "id": "1.7/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "p истинно в каждый момент; это бесконечно много событий, а не одно. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\n"
+    },
+    {
+      "id": "1.7/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начальной паузы p навсегда истинно; событий бесконечно много. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=0 (prefix[0])\nt=1: p=0 (prefix[1])\nt=2: p=1 (loop[0])\n"
+    },
+    {
+      "id": "1.7/first_then_periodic",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Первое событие происходит сразу, следующие возникают в повторяющемся цикле. Уже первое наступление p нарушает требование никогда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: p=1 (prefix[0])\n"
+    },
+    {
+      "id": "2.1/neither_ever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба события отсутствуют навсегда. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/only_b_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Только b происходит в начальный момент, затем событий нет. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/only_a_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только a происходит в начальный момент, затем событий нет. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "2.1/both_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Единственные a и b происходят одновременно в начальный момент. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/only_b_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Происходит только b после начальной паузы; a отсутствует навсегда. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/only_a_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Происходит только a после начальной паузы; b отсутствует навсегда. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.1/simultaneous_once",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы оба события происходят одновременно, более раннего b нет. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/b_then_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Сначала b, затем a без одновременного b. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\n"
+    },
+    {
+      "id": "2.1/b_initial_then_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b происходит в начальный момент, a в следующий момент при b=0. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.1/a_then_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a происходит раньше первого b. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.1/b_then_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Сначала отдельное b, затем совместное a и b. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/b_initial_then_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное отдельное b предшествует совместному a и b. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/b_then_delayed_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Между b и a есть долгая конечная пауза; при a значение b ложно. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=0, b=0 (prefix[2])\nt=3: a=0, b=0 (prefix[3])\nt=4: a=0, b=0 (prefix[4])\nt=5: a=1, b=0 (prefix[5])\n"
+    },
+    {
+      "id": "2.1/repeated_both_without_prior_b",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "События повторяются совместно; первое a совпало с первым b. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/valid_joint_then_a_alone",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После первой совместной пары позже происходит a без b. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (prefix[2])\nt=3: a=1, b=0 (prefix[3])\n"
+    },
+    {
+      "id": "2.1/b_then_repeated_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального b несколько раз происходит a при b=0. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.1/a_before_b_then_joint",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начальное a предшествует b; последующее совместное событие не отменяет начальное нарушение. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "2.1/periodic_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Цикл повторяет совместные события; первое a совпадает с первым b. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/periodic_b_then_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В первом и последующих циклах b предшествует a, но не совпадает с ним. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (loop[0])\nt=2: a=1, b=0 (loop[1])\n"
+    },
+    {
+      "id": "2.1/periodic_a_then_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В первом цикле a возникает раньше первого b. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.1/always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты, включая начальный. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/always_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно всегда, a не происходит никогда. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/b_then_always_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального b предикат a навсегда истинен, а b ложен. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.1/b_then_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное отдельное b предшествует постоянной истинности обоих предикатов. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/violation_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В префиксе была совместная пара, а в повторяемом цикле a появляется без b. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\nt=3: a=1, b=0 (loop[1])\n"
+    },
+    {
+      "id": "2.1/initial_b_then_a_in_late_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b происходит только в начале, a появляется позднее в повторяющемся цикле. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=0 (loop[0])\nt=2: a=0, b=0 (loop[1])\nt=3: a=1, b=0 (loop[2])\n"
+    },
+    {
+      "id": "2.1/becomes_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начальной паузы оба предиката навсегда истинны; до первого a отдельного b не было. Ни в один момент a не происходит без b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.1/b_then_joint_then_a_alone",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Сначала отдельное b, затем совместная пара и затем a при b=0. Есть состояние с a=1, b=0.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\n"
+    },
+    {
+      "id": "2.2/neither_ever",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Оба события отсутствуют навсегда. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.2/only_b_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только b происходит в начальный момент, затем событий нет. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.2/only_a_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только a происходит в начальный момент, затем событий нет. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.2/both_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Единственные a и b происходят одновременно в начальный момент. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/only_b_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Происходит только b после начальной паузы; a отсутствует навсегда. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.2/only_a_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Происходит только a после начальной паузы; b отсутствует навсегда. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.2/simultaneous_once",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы оба события происходят одновременно, более раннего b нет. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/b_then_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Сначала b, затем a без одновременного b. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\n"
+    },
+    {
+      "id": "2.2/b_initial_then_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b происходит в начальный момент, a в следующий момент при b=0. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.2/a_then_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a происходит раньше первого b. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.2/b_then_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Сначала отдельное b, затем совместное a и b. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/b_initial_then_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное отдельное b предшествует совместному a и b. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/b_then_delayed_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Между b и a есть долгая конечная пауза; при a значение b ложно. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=0, b=0 (prefix[2])\nt=3: a=0, b=0 (prefix[3])\nt=4: a=0, b=0 (prefix[4])\nt=5: a=1, b=0 (prefix[5])\n"
+    },
+    {
+      "id": "2.2/repeated_both_without_prior_b",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "События повторяются совместно; первое a совпало с первым b. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/valid_joint_then_a_alone",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После первой совместной пары позже происходит a без b. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (prefix[2])\nt=3: a=1, b=0 (prefix[3])\n"
+    },
+    {
+      "id": "2.2/b_then_repeated_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального b несколько раз происходит a при b=0. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.2/a_before_b_then_joint",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начальное a предшествует b; последующее совместное событие не отменяет начальное нарушение. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "2.2/periodic_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Цикл повторяет совместные события; первое a совпадает с первым b. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/periodic_b_then_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В первом и последующих циклах b предшествует a, но не совпадает с ним. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (loop[0])\nt=2: a=1, b=0 (loop[1])\n"
+    },
+    {
+      "id": "2.2/periodic_a_then_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В первом цикле a возникает раньше первого b. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.2/always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты, включая начальный. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/always_b_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b истинно всегда, a не происходит никогда. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=1 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=1 (loop[0])\n"
+    },
+    {
+      "id": "2.2/b_then_always_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального b предикат a навсегда истинен, а b ложен. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.2/b_then_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное отдельное b предшествует постоянной истинности обоих предикатов. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/violation_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В префиксе была совместная пара, а в повторяемом цикле a появляется без b. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\nt=3: a=1, b=0 (loop[1])\n"
+    },
+    {
+      "id": "2.2/initial_b_then_a_in_late_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b происходит только в начале, a появляется позднее в повторяющемся цикле. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=0 (loop[0])\nt=2: a=0, b=0 (loop[1])\nt=3: a=1, b=0 (loop[2])\n"
+    },
+    {
+      "id": "2.2/becomes_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начальной паузы оба предиката навсегда истинны; до первого a отдельного b не было. Оба события встречаются, и всякое a сопровождается одновременным b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.2/b_then_joint_then_a_alone",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Сначала отдельное b, затем совместная пара и затем a при b=0. Не выполнено обязательное появление обоих событий либо есть a без одновременного b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\n"
+    },
+    {
+      "id": "2.3/neither_ever",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Оба события отсутствуют навсегда. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/only_b_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только b происходит в начальный момент, затем событий нет. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/only_a_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только a происходит в начальный момент, затем событий нет. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/both_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Единственные a и b происходят одновременно в начальный момент. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=1 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/only_b_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Происходит только b после начальной паузы; a отсутствует навсегда. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/only_a_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Происходит только a после начальной паузы; b отсутствует навсегда. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/simultaneous_once",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы оба события происходят одновременно, более раннего b нет. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/b_then_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Сначала b, затем a без одновременного b. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/b_initial_then_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b происходит в начальный момент, a в следующий момент при b=0. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/a_then_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a происходит раньше первого b. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "2.3/b_then_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Сначала отдельное b, затем совместное a и b. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/b_initial_then_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное отдельное b предшествует совместному a и b. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/b_then_delayed_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Между b и a есть долгая конечная пауза; при a значение b ложно. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/repeated_both_without_prior_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "События повторяются совместно; первое a совпало с первым b. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (prefix[2])\nt=3: a=1, b=1 (prefix[3])\nt=4: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=5: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/valid_joint_then_a_alone",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После первой совместной пары позже происходит a без b. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (prefix[2])\nt=3: a=1, b=0 (prefix[3])\nt=4: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=5: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/b_then_repeated_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального b несколько раз происходит a при b=0. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/a_before_b_then_joint",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начальное a предшествует b; последующее совместное событие не отменяет начальное нарушение. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "2.3/periodic_both",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Цикл повторяет совместные события; первое a совпадает с первым b. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[1])\nt=3: a=1, b=1 (loop[0])\n"
+    },
+    {
+      "id": "2.3/periodic_b_then_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В первом и последующих циклах b предшествует a, но не совпадает с ним. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/periodic_a_then_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В первом цикле a возникает раньше первого b. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/always_both",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты, включая начальный. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=1 (prefix[0])\nt=1: a=1, b=1 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=1, b=1 (loop[0])\n"
+    },
+    {
+      "id": "2.3/always_b_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b истинно всегда, a не происходит никогда. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=1 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=1 (loop[0])\n"
+    },
+    {
+      "id": "2.3/b_then_always_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального b предикат a навсегда истинен, а b ложен. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/b_then_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное отдельное b предшествует постоянной истинности обоих предикатов. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/violation_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В префиксе была совместная пара, а в повторяемом цикле a появляется без b. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=1, b=0 (loop[1])\nt=4: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "2.3/initial_b_then_a_in_late_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b происходит только в начале, a появляется позднее в повторяющемся цикле. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "2.3/becomes_always_both",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начальной паузы оба предиката навсегда истинны; до первого a отдельного b не было. Отсутствует обязательное событие либо первое a не имеет более раннего b.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=1, b=1 (loop[0])\n"
+    },
+    {
+      "id": "2.3/b_then_joint_then_a_alone",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Сначала отдельное b, затем совместная пара и затем a при b=0. Оба события встречаются, и до каждого a уже было более раннее b.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/never",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие не происходит ни в начальный момент, ни позднее. Мотор не запускается ни разу.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\n    --- начало цикла контрпримера ---\nt=1: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.1/never_long_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начало и повторяющийся цикл содержат только нули. Мотор не запускается ни разу.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\n    --- начало цикла контрпримера ---\nt=3: a=0 (loop[0])\nt=4: a=0 (loop[1])\n"
+    },
+    {
+      "id": "3.1/once_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие происходит один раз в начальный момент, затем больше не происходит. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/once_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля действие происходит один раз, затем прекращается навсегда. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/once_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Единственное действие происходит после долгой конечной паузы. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/twice_separated",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два действия разделены шагом без действия, затем новых действий нет. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/twice_adjacent",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие происходит в двух соседних состояниях после начальной паузы. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/twice_from_initial",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие происходит в начальный и следующий моменты. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/delayed_second",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Первое действие происходит сразу, второе после долгой паузы. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/three_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Три действия разделены нулями, после них действия прекращаются. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/periodic_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие повторяется через один шаг без действия. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/periodic_with_pauses",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие повторяется с двумя нулями между соседними наступлениями. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/event_only_in_loop",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В начале действий нет, затем они повторяются внутри цикла. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие происходит в каждый момент, начиная с начального. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/becomes_always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы действие происходит на каждом шаге навсегда. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/adjacent_only_in_loop",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два соседних действия встречаются внутри повторяющегося цикла. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/adjacent_across_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Внутри одного прохода цикла соседних единиц нет, но последняя и первая единицы соседствуют на стыке повторений. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/adjacent_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Последнее действие префикса соседствует с первым действием цикла. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/first_then_periodic",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное действие сменяется бесконечными повторениями с паузами; соседних действий нет. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.1/early_adjacent_then_alternating",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В начале есть два соседних действия, после чего действия чередуются с паузами. В модели есть хотя бы один запуск мотора.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.2/never",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие не происходит ни в начальный момент, ни позднее. Столкновений с препятствием нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.2/never_long_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начало и повторяющийся цикл содержат только нули. Столкновений с препятствием нет.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.2/once_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит один раз в начальный момент, затем больше не происходит. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\n"
+    },
+    {
+      "id": "3.2/once_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального нуля действие происходит один раз, затем прекращается навсегда. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.2/once_delayed",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Единственное действие происходит после долгой конечной паузы. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=0 (prefix[3])\nt=4: a=0 (prefix[4])\nt=5: a=0 (prefix[5])\nt=6: a=1 (prefix[6])\n"
+    },
+    {
+      "id": "3.2/twice_separated",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два действия разделены шагом без действия, затем новых действий нет. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.2/twice_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в двух соседних состояниях после начальной паузы. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.2/twice_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в начальный и следующий моменты. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\n"
+    },
+    {
+      "id": "3.2/delayed_second",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Первое действие происходит сразу, второе после долгой паузы. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\n"
+    },
+    {
+      "id": "3.2/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три действия разделены нулями, после них действия прекращаются. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.2/periodic_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие повторяется через один шаг без действия. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.2/periodic_with_pauses",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие повторяется с двумя нулями между соседними наступлениями. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.2/event_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В начале действий нет, затем они повторяются внутри цикла. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=0 (loop[0])\nt=4: a=0 (loop[1])\nt=5: a=1 (loop[2])\n"
+    },
+    {
+      "id": "3.2/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в каждый момент, начиная с начального. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\n"
+    },
+    {
+      "id": "3.2/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы действие происходит на каждом шаге навсегда. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.2/adjacent_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два соседних действия встречаются внутри повторяющегося цикла. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (loop[0])\nt=2: a=1 (loop[1])\n"
+    },
+    {
+      "id": "3.2/adjacent_across_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Внутри одного прохода цикла соседних единиц нет, но последняя и первая единицы соседствуют на стыке повторений. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.2/adjacent_at_prefix_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Последнее действие префикса соседствует с первым действием цикла. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.2/first_then_periodic",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начальное действие сменяется бесконечными повторениями с паузами; соседних действий нет. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\n"
+    },
+    {
+      "id": "3.2/early_adjacent_then_alternating",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В начале есть два соседних действия, после чего действия чередуются с паузами. Есть хотя бы одно столкновение с препятствием.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\n"
+    },
+    {
+      "id": "3.3/never",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие не происходит ни в начальный момент, ни позднее. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.3/never_long_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начало и повторяющийся цикл содержат только нули. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\n    --- начало цикла контрпримера ---\nt=3: a=0 (loop[0])\nt=4: a=0 (loop[1])\n"
+    },
+    {
+      "id": "3.3/once_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие происходит один раз в начальный момент, затем больше не происходит. Робот подаёт ровно один звуковой сигнал.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.3/once_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля действие происходит один раз, затем прекращается навсегда. Робот подаёт ровно один звуковой сигнал.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.3/once_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Единственное действие происходит после долгой конечной паузы. Робот подаёт ровно один звуковой сигнал.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.3/twice_separated",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два действия разделены шагом без действия, затем новых действий нет. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=1 (prefix[3])\n"
+    },
+    {
+      "id": "3.3/twice_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в двух соседних состояниях после начальной паузы. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=1 (prefix[2])\n"
+    },
+    {
+      "id": "3.3/twice_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в начальный и следующий моменты. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.3/delayed_second",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Первое действие происходит сразу, второе после долгой паузы. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=0 (prefix[3])\nt=4: a=0 (prefix[4])\nt=5: a=0 (prefix[5])\nt=6: a=1 (prefix[6])\n"
+    },
+    {
+      "id": "3.3/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три действия разделены нулями, после них действия прекращаются. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=1 (prefix[3])\n"
+    },
+    {
+      "id": "3.3/periodic_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие повторяется через один шаг без действия. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (loop[0])\nt=2: a=0 (loop[1])\nt=3: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.3/periodic_with_pauses",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие повторяется с двумя нулями между соседними наступлениями. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (loop[0])\nt=2: a=0 (loop[1])\nt=3: a=0 (loop[2])\nt=4: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.3/event_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В начале действий нет, затем они повторяются внутри цикла. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=0 (loop[0])\nt=4: a=0 (loop[1])\nt=5: a=1 (loop[2])\nt=6: a=0 (loop[3])\nt=7: a=0 (loop[0])\nt=8: a=0 (loop[1])\nt=9: a=1 (loop[2])\n"
+    },
+    {
+      "id": "3.3/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в каждый момент, начиная с начального. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.3/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы действие происходит на каждом шаге навсегда. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=1 (loop[0])\nt=3: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.3/adjacent_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два соседних действия встречаются внутри повторяющегося цикла. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (loop[0])\nt=2: a=1 (loop[1])\nt=3: a=1 (loop[2])\n"
+    },
+    {
+      "id": "3.3/adjacent_across_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Внутри одного прохода цикла соседних единиц нет, но последняя и первая единицы соседствуют на стыке повторений. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (loop[0])\nt=2: a=0 (loop[1])\nt=3: a=1 (loop[2])\n"
+    },
+    {
+      "id": "3.3/adjacent_at_prefix_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Последнее действие префикса соседствует с первым действием цикла. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.3/first_then_periodic",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начальное действие сменяется бесконечными повторениями с паузами; соседних действий нет. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=0 (loop[0])\nt=2: a=0 (loop[1])\nt=3: a=1 (loop[2])\n"
+    },
+    {
+      "id": "3.3/early_adjacent_then_alternating",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В начале есть два соседних действия, после чего действия чередуются с паузами. Звуковых сигналов нет либо их больше одного.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.4/never",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие не происходит ни в начальный момент, ни позднее. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/never_long_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начало и повторяющийся цикл содержат только нули. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/once_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие происходит один раз в начальный момент, затем больше не происходит. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/once_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля действие происходит один раз, затем прекращается навсегда. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/once_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Единственное действие происходит после долгой конечной паузы. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/twice_separated",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два действия разделены шагом без действия, затем новых действий нет. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/twice_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в двух соседних состояниях после начальной паузы. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=1 (prefix[2])\n"
+    },
+    {
+      "id": "3.4/twice_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в начальный и следующий моменты. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.4/delayed_second",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Первое действие происходит сразу, второе после долгой паузы. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/three_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Три действия разделены нулями, после них действия прекращаются. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/periodic_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие повторяется через один шаг без действия. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/periodic_with_pauses",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие повторяется с двумя нулями между соседними наступлениями. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/event_only_in_loop",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В начале действий нет, затем они повторяются внутри цикла. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в каждый момент, начиная с начального. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.4/becomes_always_true",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы действие происходит на каждом шаге навсегда. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=1 (loop[0])\nt=3: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.4/adjacent_only_in_loop",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два соседних действия встречаются внутри повторяющегося цикла. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (loop[0])\nt=2: a=1 (loop[1])\nt=3: a=1 (loop[2])\n"
+    },
+    {
+      "id": "3.4/adjacent_across_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Внутри одного прохода цикла соседних единиц нет, но последняя и первая единицы соседствуют на стыке повторений. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (loop[0])\nt=2: a=0 (loop[1])\nt=3: a=1 (loop[2])\nt=4: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.4/adjacent_at_prefix_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Последнее действие префикса соседствует с первым действием цикла. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=1 (loop[0])\n"
+    },
+    {
+      "id": "3.4/first_then_periodic",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное действие сменяется бесконечными повторениями с паузами; соседних действий нет. Датчик не передаёт сообщения в два соседних момента.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.4/early_adjacent_then_alternating",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В начале есть два соседних действия, после чего действия чередуются с паузами. Сообщения передаются в два соседних момента; последующая пауза не отменяет нарушение.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=1 (prefix[1])\n"
+    },
+    {
+      "id": "3.5/never",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие не происходит ни в начальный момент, ни позднее. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/never_long_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начало и повторяющийся цикл содержат только нули. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\n    --- начало цикла контрпримера ---\nt=3: a=0 (loop[0])\nt=4: a=0 (loop[1])\n"
+    },
+    {
+      "id": "3.5/once_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит один раз в начальный момент, затем больше не происходит. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=0 (loop[0])\nt=2: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/once_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального нуля действие происходит один раз, затем прекращается навсегда. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=0 (loop[0])\nt=3: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=4: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/once_delayed",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Единственное действие происходит после долгой конечной паузы. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=0 (prefix[3])\nt=4: a=0 (prefix[4])\nt=5: a=0 (prefix[5])\nt=6: a=1 (prefix[6])\nt=7: a=0 (loop[0])\nt=8: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=9: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/twice_separated",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два действия разделены шагом без действия, затем новых действий нет. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=1 (prefix[3])\nt=4: a=0 (loop[0])\nt=5: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=6: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/twice_adjacent",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в двух соседних состояниях после начальной паузы. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=1 (prefix[2])\nt=3: a=0 (loop[0])\nt=4: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=5: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/twice_from_initial",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Действие происходит в начальный и следующий моменты. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=0 (loop[0])\nt=3: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=4: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/delayed_second",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Первое действие происходит сразу, второе после долгой паузы. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1 (prefix[0])\nt=1: a=0 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=0 (prefix[3])\nt=4: a=0 (prefix[4])\nt=5: a=0 (prefix[5])\nt=6: a=1 (prefix[6])\nt=7: a=0 (loop[0])\nt=8: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=9: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/three_events",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Три действия разделены нулями, после них действия прекращаются. Измерений нет либо после конечного числа измерений они прекращаются навсегда.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0 (prefix[0])\nt=1: a=1 (prefix[1])\nt=2: a=0 (prefix[2])\nt=3: a=1 (prefix[3])\nt=4: a=0 (prefix[4])\nt=5: a=1 (prefix[5])\nt=6: a=0 (loop[0])\nt=7: a=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=8: a=0 (loop[0])\n"
+    },
+    {
+      "id": "3.5/periodic_events",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие повторяется через один шаг без действия. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/periodic_with_pauses",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие повторяется с двумя нулями между соседними наступлениями. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/event_only_in_loop",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В начале действий нет, затем они повторяются внутри цикла. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Действие происходит в каждый момент, начиная с начального. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/becomes_always_true",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы действие происходит на каждом шаге навсегда. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/adjacent_only_in_loop",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два соседних действия встречаются внутри повторяющегося цикла. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/adjacent_across_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Внутри одного прохода цикла соседних единиц нет, но последняя и первая единицы соседствуют на стыке повторений. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/adjacent_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Последнее действие префикса соседствует с первым действием цикла. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/first_then_periodic",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное действие сменяется бесконечными повторениями с паузами; соседних действий нет. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "3.5/early_adjacent_then_alternating",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В начале есть два соседних действия, после чего действия чередуются с паузами. Измерения расстояния повторяются без окончательной остановки.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/neither_ever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката ложны всегда. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/only_b_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Только b истинно в начальном состоянии, затем вечные нули. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/only_a_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только a истинно в начальном состоянии, b не появляется никогда. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "4.1/both_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны только в начальный момент. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/only_b_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы только b становится истинным один раз. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/only_a_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы только a становится истинным один раз. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "4.1/simultaneous_once",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы оба предиката истинны одновременно один раз. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/a_then_b_next",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b истинно ровно в следующем состоянии после a. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "4.1/a_then_b_delayed",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b появляется после a с задержкой в несколько шагов. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "4.1/b_then_a_no_later_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b истинно только до a и не появляется после него. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\n"
+    },
+    {
+      "id": "4.1/two_requests_one_late_response",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два состояния с a=1 предшествуют одному более позднему b=1. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "4.1/response_then_unanswered_request",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После первого a есть b, но после второго a новых b нет. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "4.1/multiple_immediate_responses",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Каждое из двух a сопровождается b на следующем шаге. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "4.1/always_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно всегда, a всегда ложно. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/always_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a истинно всегда, b всегда ложно. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "4.1/always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/becomes_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля оба предиката истинны навсегда. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/a_initial_then_both_forever",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начальное a=1, b=0 сменяется постоянной истинностью обоих предикатов. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\n"
+    },
+    {
+      "id": "4.1/periodic_alternating",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В цикле a и b чередуются, каждое a сменяется b на следующем шаге. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.1/periodic_simultaneous",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Совместная истинность чередуется с парой нулей. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/periodic_delayed_response",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В каждом цикле между a и b есть промежуточный нулевой шаг. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.1/periodic_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a повторяется бесконечно, b никогда не истинно. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.1/periodic_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b повторяется бесконечно, a никогда не истинно. Движение всегда сопровождается свободным путём.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.1/b_initial_then_recurring_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b было только в начале, после него бесконечно повторяется a без новых b. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.1/delayed_response_across_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После последнего a цикла следующий шаг нулевой, а b приходит позднее в следующем повторении. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\nt=2: a=0, b=1 (loop[1])\nt=3: a=1, b=0 (loop[2])\n"
+    },
+    {
+      "id": "4.1/response_at_cycle_wrap",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a в конце цикла сменяется b в начале следующего повторения. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (loop[0])\nt=2: a=1, b=0 (loop[1])\n"
+    },
+    {
+      "id": "4.1/bad_next_at_prefix_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После последнего a префикса первый шаг цикла нулевой; b появляется только позднее. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "4.1/good_next_at_prefix_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После последнего a префикса уже первое состояние цикла имеет b=1. Есть движение при несвободном пути.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "4.2/neither_ever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката ложны всегда. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/only_b_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Только b истинно в начальном состоянии, затем вечные нули. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/only_a_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только a истинно в начальном состоянии, b не появляется никогда. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/both_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Оба предиката истинны только в начальный момент. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=1 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/only_b_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы только b становится истинным один раз. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/only_a_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы только a становится истинным один раз. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/simultaneous_once",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы оба предиката истинны одновременно один раз. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/a_then_b_next",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно ровно в следующем состоянии после a. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/a_then_b_delayed",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b появляется после a с задержкой в несколько шагов. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\nt=2: a=0, b=0 (prefix[2])\n"
+    },
+    {
+      "id": "4.2/b_then_a_no_later_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b истинно только до a и не появляется после него. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/two_requests_one_late_response",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Два состояния с a=1 предшествуют одному более позднему b=1. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=0 (prefix[1])\n"
+    },
+    {
+      "id": "4.2/response_then_unanswered_request",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После первого a есть b, но после второго a новых b нет. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/multiple_immediate_responses",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Каждое из двух a сопровождается b на следующем шаге. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/always_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно всегда, a всегда ложно. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/always_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a истинно всегда, b всегда ложно. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/becomes_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля оба предиката истинны навсегда. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/a_initial_then_both_forever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное a=1, b=0 сменяется постоянной истинностью обоих предикатов. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/periodic_alternating",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В цикле a и b чередуются, каждое a сменяется b на следующем шаге. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/periodic_simultaneous",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Совместная истинность чередуется с парой нулей. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (loop[0])\nt=2: a=0, b=0 (loop[1])\n"
+    },
+    {
+      "id": "4.2/periodic_delayed_response",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "В каждом цикле между a и b есть промежуточный нулевой шаг. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\nt=2: a=0, b=0 (loop[1])\n"
+    },
+    {
+      "id": "4.2/periodic_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a повторяется бесконечно, b никогда не истинно. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\nt=2: a=0, b=0 (loop[1])\n"
+    },
+    {
+      "id": "4.2/periodic_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b повторяется бесконечно, a никогда не истинно. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/b_initial_then_recurring_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b было только в начале, после него бесконечно повторяется a без новых b. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (loop[0])\nt=2: a=0, b=0 (loop[1])\n"
+    },
+    {
+      "id": "4.2/delayed_response_across_cycle",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После последнего a цикла следующий шаг нулевой, а b приходит позднее в следующем повторении. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\nt=2: a=0, b=1 (loop[1])\nt=3: a=1, b=0 (loop[2])\nt=4: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/response_at_cycle_wrap",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "a в конце цикла сменяется b в начале следующего повторения. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.2/bad_next_at_prefix_loop_boundary",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После последнего a префикса первый шаг цикла нулевой; b появляется только позднее. Есть обнаружение препятствия, после которого на следующем шаге робот не стоит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.2/good_next_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a префикса уже первое состояние цикла имеет b=1. После каждого обнаружения препятствия робот стоит на следующем шаге.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/neither_ever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката ложны всегда. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/only_b_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Только b истинно в начальном состоянии, затем вечные нули. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/only_a_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только a истинно в начальном состоянии, b не появляется никогда. Есть состояние с низким зарядом, после которого зарядка уже никогда не происходит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.3/both_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны только в начальный момент. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/only_b_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы только b становится истинным один раз. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/only_a_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы только a становится истинным один раз. Есть состояние с низким зарядом, после которого зарядка уже никогда не происходит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.3/simultaneous_once",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы оба предиката истинны одновременно один раз. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/a_then_b_next",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно ровно в следующем состоянии после a. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/a_then_b_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b появляется после a с задержкой в несколько шагов. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/b_then_a_no_later_b",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b истинно только до a и не появляется после него. Есть состояние с низким зарядом, после которого зарядка уже никогда не происходит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\nt=3: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=4: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.3/two_requests_one_late_response",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два состояния с a=1 предшествуют одному более позднему b=1. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/response_then_unanswered_request",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После первого a есть b, но после второго a новых b нет. Есть состояние с низким зарядом, после которого зарядка уже никогда не происходит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=1, b=0 (prefix[2])\nt=3: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=4: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.3/multiple_immediate_responses",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Каждое из двух a сопровождается b на следующем шаге. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/always_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно всегда, a всегда ложно. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/always_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a истинно всегда, b всегда ложно. Есть состояние с низким зарядом, после которого зарядка уже никогда не происходит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.3/always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/becomes_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля оба предиката истинны навсегда. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/a_initial_then_both_forever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное a=1, b=0 сменяется постоянной истинностью обоих предикатов. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/periodic_alternating",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В цикле a и b чередуются, каждое a сменяется b на следующем шаге. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/periodic_simultaneous",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Совместная истинность чередуется с парой нулей. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/periodic_delayed_response",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В каждом цикле между a и b есть промежуточный нулевой шаг. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/periodic_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a повторяется бесконечно, b никогда не истинно. Есть состояние с низким зарядом, после которого зарядка уже никогда не происходит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\nt=2: a=0, b=0 (loop[1])\n    --- начало цикла контрпримера ---\nt=3: a=1, b=0 (loop[0])\nt=4: a=0, b=0 (loop[1])\n"
+    },
+    {
+      "id": "4.3/periodic_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b повторяется бесконечно, a никогда не истинно. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/b_initial_then_recurring_a",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b было только в начале, после него бесконечно повторяется a без новых b. Есть состояние с низким зарядом, после которого зарядка уже никогда не происходит.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=1, b=0 (loop[0])\nt=2: a=0, b=0 (loop[1])\n    --- начало цикла контрпримера ---\nt=3: a=1, b=0 (loop[0])\nt=4: a=0, b=0 (loop[1])\n"
+    },
+    {
+      "id": "4.3/delayed_response_across_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a цикла следующий шаг нулевой, а b приходит позднее в следующем повторении. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/response_at_cycle_wrap",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "a в конце цикла сменяется b в начале следующего повторения. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/bad_next_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a префикса первый шаг цикла нулевой; b появляется только позднее. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.3/good_next_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a префикса уже первое состояние цикла имеет b=1. Каждое состояние с низким зарядом имеет зарядку сейчас или в будущем.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/neither_ever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката ложны всегда. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/only_b_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Только b истинно в начальном состоянии, затем вечные нули. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/only_a_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Только a истинно в начальном состоянии, b не появляется никогда. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/both_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Оба предиката истинны только в начальный момент. Есть состояние с одновременным движением и зарядкой.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=1 (prefix[0])\n"
+    },
+    {
+      "id": "4.4/only_b_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы только b становится истинным один раз. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/only_a_later",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы только a становится истинным один раз. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/simultaneous_once",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы оба предиката истинны одновременно один раз. Есть состояние с одновременным движением и зарядкой.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (prefix[1])\n"
+    },
+    {
+      "id": "4.4/a_then_b_next",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно ровно в следующем состоянии после a. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/a_then_b_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b появляется после a с задержкой в несколько шагов. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/b_then_a_no_later_b",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно только до a и не появляется после него. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/two_requests_one_late_response",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два состояния с a=1 предшествуют одному более позднему b=1. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/response_then_unanswered_request",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После первого a есть b, но после второго a новых b нет. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/multiple_immediate_responses",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Каждое из двух a сопровождается b на следующем шаге. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/always_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно всегда, a всегда ложно. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/always_a_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "a истинно всегда, b всегда ложно. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/always_both",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты. Есть состояние с одновременным движением и зарядкой.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=1 (prefix[0])\n"
+    },
+    {
+      "id": "4.4/becomes_always_both",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После начального нуля оба предиката истинны навсегда. Есть состояние с одновременным движением и зарядкой.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (loop[0])\n"
+    },
+    {
+      "id": "4.4/a_initial_then_both_forever",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Начальное a=1, b=0 сменяется постоянной истинностью обоих предикатов. Есть состояние с одновременным движением и зарядкой.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=1, b=1 (loop[0])\n"
+    },
+    {
+      "id": "4.4/periodic_alternating",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В цикле a и b чередуются, каждое a сменяется b на следующем шаге. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/periodic_simultaneous",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Совместная истинность чередуется с парой нулей. Есть состояние с одновременным движением и зарядкой.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=1 (loop[0])\n"
+    },
+    {
+      "id": "4.4/periodic_delayed_response",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В каждом цикле между a и b есть промежуточный нулевой шаг. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/periodic_a_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "a повторяется бесконечно, b никогда не истинно. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/periodic_b_only",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b повторяется бесконечно, a никогда не истинно. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/b_initial_then_recurring_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b было только в начале, после него бесконечно повторяется a без новых b. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/delayed_response_across_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a цикла следующий шаг нулевой, а b приходит позднее в следующем повторении. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/response_at_cycle_wrap",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "a в конце цикла сменяется b в начале следующего повторения. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/bad_next_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a префикса первый шаг цикла нулевой; b появляется только позднее. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.4/good_next_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a префикса уже первое состояние цикла имеет b=1. Движение и зарядка не происходят одновременно.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/neither_ever",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Оба предиката ложны всегда. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.5/only_b_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только b истинно в начальном состоянии, затем вечные нули. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.5/only_a_initially",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "Только a истинно в начальном состоянии, b не появляется никогда. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.5/both_initially",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны только в начальный момент. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/only_b_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы только b становится истинным один раз. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.5/only_a_later",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "После паузы только a становится истинным один раз. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (prefix[1])\nt=2: a=0, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=3: a=0, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.5/simultaneous_once",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После паузы оба предиката истинны одновременно один раз. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/a_then_b_next",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно ровно в следующем состоянии после a. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/a_then_b_delayed",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b появляется после a с задержкой в несколько шагов. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/b_then_a_no_later_b",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b истинно только до a и не появляется после него. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/two_requests_one_late_response",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Два состояния с a=1 предшествуют одному более позднему b=1. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/response_then_unanswered_request",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После первого a есть b, но после второго a новых b нет. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/multiple_immediate_responses",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Каждое из двух a сопровождается b на следующем шаге. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/always_b_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b истинно всегда, a всегда ложно. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=1 (prefix[0])\nt=1: a=0, b=1 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=1 (loop[0])\n"
+    },
+    {
+      "id": "4.5/always_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a истинно всегда, b всегда ложно. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=1, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.5/always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Оба предиката истинны во все моменты. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/becomes_always_both",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После начального нуля оба предиката истинны навсегда. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/a_initial_then_both_forever",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Начальное a=1, b=0 сменяется постоянной истинностью обоих предикатов. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/periodic_alternating",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В цикле a и b чередуются, каждое a сменяется b на следующем шаге. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/periodic_simultaneous",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "Совместная истинность чередуется с парой нулей. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/periodic_delayed_response",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "В каждом цикле между a и b есть промежуточный нулевой шаг. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/periodic_a_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "a повторяется бесконечно, b никогда не истинно. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=1, b=0 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[1])\nt=3: a=1, b=0 (loop[0])\n"
+    },
+    {
+      "id": "4.5/periodic_b_only",
+      "expected": false,
+      "actual": false,
+      "status": "PASS",
+      "note": "b повторяется бесконечно, a никогда не истинно. Хотя бы один датчик никогда не передаёт показания.",
+      "detail": "Найден контрпример",
+      "trace": "Контрпример:\nt=0: a=0, b=0 (prefix[0])\nt=1: a=0, b=1 (loop[0])\n    --- начало цикла контрпримера ---\nt=2: a=0, b=0 (loop[1])\nt=3: a=0, b=1 (loop[0])\n"
+    },
+    {
+      "id": "4.5/b_initial_then_recurring_a",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "b было только в начале, после него бесконечно повторяется a без новых b. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/delayed_response_across_cycle",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a цикла следующий шаг нулевой, а b приходит позднее в следующем повторении. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/response_at_cycle_wrap",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "a в конце цикла сменяется b в начале следующего повторения. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/bad_next_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a префикса первый шаг цикла нулевой; b появляется только позднее. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    },
+    {
+      "id": "4.5/good_next_at_prefix_loop_boundary",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "note": "После последнего a префикса уже первое состояние цикла имеет b=1. Показания передали оба датчика хотя бы по одному разу.",
+      "detail": "Свойство выполняется",
+      "trace": ""
+    }
+  ],
+  "counts": {
+    "PASS": 423,
+    "FAIL": 0,
+    "ERROR": 0
+  }
+}

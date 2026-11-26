@@ -1,0 +1,1017 @@
+===== p01_mutex.log =====
+pan: ltl formula p01_mutex
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p01_mutex)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p01_mutex
+	_spin_nvr.tmp:59, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p04_request_before_entry_0.log =====
+pan: ltl formula p04_request_before_entry_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p04_request_before_entry_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p04_request_before_entry_0
+	_spin_nvr.tmp:8, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p04_request_before_entry_1.log =====
+pan: ltl formula p04_request_before_entry_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p04_request_before_entry_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p04_request_before_entry_1
+	_spin_nvr.tmp:17, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p02_no_starvation_0.log =====
+pan: ltl formula p02_no_starvation_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p02_no_starvation_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+      115 states, stored (220 visited)
+      224 states, matched
+      444 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.013	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p02_no_starvation_0
+	_spin_nvr.tmp:28, state 13, "-end-"
+	(1 of 13 states)
+
+pan: elapsed time 0 seconds
+
+===== p02_no_starvation_1.log =====
+pan: ltl formula p02_no_starvation_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p02_no_starvation_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+      115 states, stored (208 visited)
+      203 states, matched
+      411 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.013	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p02_no_starvation_1
+	_spin_nvr.tmp:39, state 13, "-end-"
+	(1 of 13 states)
+
+pan: elapsed time 0 seconds
+
+===== p03_progress.log =====
+pan: ltl formula p03_progress
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p03_progress)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 98, errors: 0
+      117 states, stored (220 visited)
+      194 states, matched
+      414 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.013	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p03_progress
+	_spin_nvr.tmp:50, state 13, "-end-"
+	(1 of 13 states)
+
+pan: elapsed time 0 seconds
+
+===== p09_flag_held_0.log =====
+pan: ltl formula p09_flag_held_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p09_flag_held_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p09_flag_held_0
+	_spin_nvr.tmp:68, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p09_flag_held_1.log =====
+pan: ltl formula p09_flag_held_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p09_flag_held_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p09_flag_held_1
+	_spin_nvr.tmp:77, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p05_work_inside_0.log =====
+pan: ltl formula p05_work_inside_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p05_work_inside_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p05_work_inside_0
+	_spin_nvr.tmp:86, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p05_work_inside_1.log =====
+pan: ltl formula p05_work_inside_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p05_work_inside_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p05_work_inside_1
+	_spin_nvr.tmp:95, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p06_start_before_exit_0.log =====
+pan: ltl formula p06_start_before_exit_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p06_start_before_exit_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       94 states, stored (100 visited)
+       75 states, matched
+      175 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p06_start_before_exit_0
+	_spin_nvr.tmp:110, state 20, "-end-"
+	(1 of 20 states)
+
+pan: elapsed time 0 seconds
+
+===== p06_start_before_exit_1.log =====
+pan: ltl formula p06_start_before_exit_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p06_start_before_exit_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       94 states, stored
+       81 states, matched
+      175 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p06_start_before_exit_1
+	_spin_nvr.tmp:125, state 20, "-end-"
+	(1 of 20 states)
+
+pan: elapsed time 0 seconds
+
+===== p12_one_operation_kind_0.log =====
+pan: ltl formula p12_one_operation_kind_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p12_one_operation_kind_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p12_one_operation_kind_0
+	_spin_nvr.tmp:134, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p12_one_operation_kind_1.log =====
+pan: ltl formula p12_one_operation_kind_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p12_one_operation_kind_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.009	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p12_one_operation_kind_1
+	_spin_nvr.tmp:143, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+
+===== p11_operation_finishes_0.log =====
+pan: ltl formula p11_operation_finishes_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p11_operation_finishes_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       93 states, stored (96 visited)
+       84 states, matched
+      180 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         2 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p11_operation_finishes_0
+	_spin_nvr.tmp:158, state 20, "-end-"
+	(1 of 20 states)
+
+pan: elapsed time 0 seconds
+
+===== p11_operation_finishes_1.log =====
+pan: ltl formula p11_operation_finishes_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p11_operation_finishes_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       93 states, stored
+       87 states, matched
+      180 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p11_operation_finishes_1
+	_spin_nvr.tmp:173, state 20, "-end-"
+	(1 of 20 states)
+
+pan: elapsed time 0 seconds
+
+===== p07_no_restart_before_exit_0.log =====
+pan: ltl formula p07_no_restart_before_exit_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p07_no_restart_before_exit_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       94 states, stored
+       81 states, matched
+      175 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p07_no_restart_before_exit_0
+	_spin_nvr.tmp:185, state 20, "(!(!(inside[0])))"
+	_spin_nvr.tmp:185, state 20, "((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:190, state 28, "(!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING)))))"
+	_spin_nvr.tmp:190, state 28, "(1)"
+	_spin_nvr.tmp:202, state 48, "(!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING)))))"
+	_spin_nvr.tmp:202, state 48, "(1)"
+	_spin_nvr.tmp:207, state 52, "-end-"
+	(4 of 52 states)
+
+pan: elapsed time 0 seconds
+
+===== p07_no_restart_before_exit_1.log =====
+pan: ltl formula p07_no_restart_before_exit_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p07_no_restart_before_exit_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       94 states, stored
+       81 states, matched
+      175 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p07_no_restart_before_exit_1
+	_spin_nvr.tmp:219, state 20, "(!(!(inside[1])))"
+	_spin_nvr.tmp:219, state 20, "((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:224, state 28, "(!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING)))))"
+	_spin_nvr.tmp:224, state 28, "(1)"
+	_spin_nvr.tmp:236, state 48, "(!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING)))))"
+	_spin_nvr.tmp:236, state 48, "(1)"
+	_spin_nvr.tmp:241, state 52, "-end-"
+	(4 of 52 states)
+
+pan: elapsed time 0 seconds
+
+===== p08_eventual_exit_0.log =====
+pan: ltl formula p08_eventual_exit_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p08_eventual_exit_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       94 states, stored (113 visited)
+       85 states, matched
+      198 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p08_eventual_exit_0
+	_spin_nvr.tmp:252, state 13, "-end-"
+	(1 of 13 states)
+
+pan: elapsed time 0 seconds
+
+===== p08_eventual_exit_1.log =====
+pan: ltl formula p08_eventual_exit_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p08_eventual_exit_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       94 states, stored (111 visited)
+       85 states, matched
+      196 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p08_eventual_exit_1
+	_spin_nvr.tmp:263, state 13, "-end-"
+	(1 of 13 states)
+
+pan: elapsed time 0 seconds
+
+===== p10_release_before_request_0.log =====
+pan: ltl formula p10_release_before_request_0
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p10_release_before_request_0)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       90 states, stored (93 visited)
+       75 states, matched
+      168 transitions (= visited+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p10_release_before_request_0
+	_spin_nvr.tmp:278, state 20, "-end-"
+	(1 of 20 states)
+
+pan: elapsed time 0 seconds
+
+===== p10_release_before_request_1.log =====
+pan: ltl formula p10_release_before_request_1
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (p10_release_before_request_1)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 88 byte, depth reached 93, errors: 0
+       90 states, stored
+       78 states, matched
+      168 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.010	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.236	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p10_release_before_request_1
+	_spin_nvr.tmp:293, state 20, "-end-"
+	(1 of 20 states)
+
+pan: elapsed time 0 seconds
+
+===== deadlock.log =====
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	- (not selected)
+	assertion violations	+
+	acceptance   cycles 	- (not selected)
+	invalid end states	+
+
+State-vector 56 byte, depth reached 47, errors: 0
+       83 states, stored
+       73 states, matched
+      156 transitions (= stored+matched)
+        2 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.007	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.237	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    5.341	memory used for DFS stack (-m100000)
+    7.536	total actual memory usage
+
+
+unreached in proctype Manipulator
+	/Users/nikiktakovalev/Documents/Promela_labs/lab2/model.pml:88, state 45, "-end-"
+	(1 of 45 states)
+unreached in init
+	(0 of 6 states)
+unreached in claim p04_request_before_entry_0
+	_spin_nvr.tmp:3, state 6, "(!((!(inside[0])||requested_visit[0])))"
+	_spin_nvr.tmp:3, state 6, "(1)"
+	_spin_nvr.tmp:8, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p04_request_before_entry_1
+	_spin_nvr.tmp:12, state 6, "(!((!(inside[1])||requested_visit[1])))"
+	_spin_nvr.tmp:12, state 6, "(1)"
+	_spin_nvr.tmp:17, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p02_no_starvation_0
+	_spin_nvr.tmp:21, state 5, "((!(!(request[0]))&&!(inside[0])))"
+	_spin_nvr.tmp:21, state 5, "(1)"
+	_spin_nvr.tmp:26, state 10, "(!(inside[0]))"
+	_spin_nvr.tmp:28, state 13, "-end-"
+	(3 of 13 states)
+unreached in claim p02_no_starvation_1
+	_spin_nvr.tmp:32, state 5, "((!(!(request[1]))&&!(inside[1])))"
+	_spin_nvr.tmp:32, state 5, "(1)"
+	_spin_nvr.tmp:37, state 10, "(!(inside[1]))"
+	_spin_nvr.tmp:39, state 13, "-end-"
+	(3 of 13 states)
+unreached in claim p03_progress
+	_spin_nvr.tmp:43, state 5, "((!(!((request[0]||request[1])))&&!((inside[0]||inside[1]))))"
+	_spin_nvr.tmp:43, state 5, "(1)"
+	_spin_nvr.tmp:48, state 10, "(!((inside[0]||inside[1])))"
+	_spin_nvr.tmp:50, state 13, "-end-"
+	(3 of 13 states)
+unreached in claim p01_mutex
+	_spin_nvr.tmp:54, state 6, "(!(!((inside[0]&&inside[1]))))"
+	_spin_nvr.tmp:54, state 6, "(1)"
+	_spin_nvr.tmp:59, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p09_flag_held_0
+	_spin_nvr.tmp:63, state 6, "(!((!(inside[0])||flag[0])))"
+	_spin_nvr.tmp:63, state 6, "(1)"
+	_spin_nvr.tmp:68, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p09_flag_held_1
+	_spin_nvr.tmp:72, state 6, "(!((!(inside[1])||flag[1])))"
+	_spin_nvr.tmp:72, state 6, "(1)"
+	_spin_nvr.tmp:77, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p05_work_inside_0
+	_spin_nvr.tmp:81, state 6, "(!((!(((phase[0]==LOADING)||(phase[0]==UNLOADING)))||inside[0])))"
+	_spin_nvr.tmp:81, state 6, "(1)"
+	_spin_nvr.tmp:86, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p05_work_inside_1
+	_spin_nvr.tmp:90, state 6, "(!((!(((phase[1]==LOADING)||(phase[1]==UNLOADING)))||inside[1])))"
+	_spin_nvr.tmp:90, state 6, "(1)"
+	_spin_nvr.tmp:95, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p06_start_before_exit_0
+	_spin_nvr.tmp:99, state 8, "((!(!(entered[0]))&&!((inside[0]&&((phase[0]==LOADING)||(phase[0]==UNLOADING))))))"
+	_spin_nvr.tmp:99, state 8, "(((!(!(entered[0]))&&!((inside[0]&&((phase[0]==LOADING)||(phase[0]==UNLOADING)))))&&!(inside[0])))"
+	_spin_nvr.tmp:99, state 8, "(1)"
+	_spin_nvr.tmp:105, state 16, "(!((inside[0]&&((phase[0]==LOADING)||(phase[0]==UNLOADING)))))"
+	_spin_nvr.tmp:105, state 16, "((!((inside[0]&&((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(inside[0])))"
+	_spin_nvr.tmp:110, state 20, "-end-"
+	(3 of 20 states)
+unreached in claim p06_start_before_exit_1
+	_spin_nvr.tmp:114, state 8, "((!(!(entered[1]))&&!((inside[1]&&((phase[1]==LOADING)||(phase[1]==UNLOADING))))))"
+	_spin_nvr.tmp:114, state 8, "(((!(!(entered[1]))&&!((inside[1]&&((phase[1]==LOADING)||(phase[1]==UNLOADING)))))&&!(inside[1])))"
+	_spin_nvr.tmp:114, state 8, "(1)"
+	_spin_nvr.tmp:120, state 16, "(!((inside[1]&&((phase[1]==LOADING)||(phase[1]==UNLOADING)))))"
+	_spin_nvr.tmp:120, state 16, "((!((inside[1]&&((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(inside[1])))"
+	_spin_nvr.tmp:125, state 20, "-end-"
+	(3 of 20 states)
+unreached in claim p12_one_operation_kind_0
+	_spin_nvr.tmp:129, state 6, "(!(!(((phase[0]==LOADING)&&(phase[0]==UNLOADING)))))"
+	_spin_nvr.tmp:129, state 6, "(1)"
+	_spin_nvr.tmp:134, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p12_one_operation_kind_1
+	_spin_nvr.tmp:138, state 6, "(!(!(((phase[1]==LOADING)&&(phase[1]==UNLOADING)))))"
+	_spin_nvr.tmp:138, state 6, "(1)"
+	_spin_nvr.tmp:143, state 10, "-end-"
+	(2 of 10 states)
+unreached in claim p11_operation_finishes_0
+	_spin_nvr.tmp:147, state 8, "((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!((inside[0]&&(phase[0]==DONE)))))"
+	_spin_nvr.tmp:147, state 8, "(((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!((inside[0]&&(phase[0]==DONE))))&&!(inside[0])))"
+	_spin_nvr.tmp:147, state 8, "(1)"
+	_spin_nvr.tmp:153, state 16, "(!((inside[0]&&(phase[0]==DONE))))"
+	_spin_nvr.tmp:153, state 16, "((!((inside[0]&&(phase[0]==DONE)))&&!(inside[0])))"
+	_spin_nvr.tmp:158, state 20, "-end-"
+	(3 of 20 states)
+unreached in claim p11_operation_finishes_1
+	_spin_nvr.tmp:162, state 8, "((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!((inside[1]&&(phase[1]==DONE)))))"
+	_spin_nvr.tmp:162, state 8, "(((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!((inside[1]&&(phase[1]==DONE))))&&!(inside[1])))"
+	_spin_nvr.tmp:162, state 8, "(1)"
+	_spin_nvr.tmp:168, state 16, "(!((inside[1]&&(phase[1]==DONE))))"
+	_spin_nvr.tmp:168, state 16, "((!((inside[1]&&(phase[1]==DONE)))&&!(inside[1])))"
+	_spin_nvr.tmp:173, state 20, "-end-"
+	(3 of 20 states)
+unreached in claim p07_no_restart_before_exit_0
+	_spin_nvr.tmp:177, state 12, "(((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!((phase[0]==DONE))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:177, state 12, "(((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!((phase[0]==DONE))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:177, state 12, "((!(!((phase[0]==DONE)))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:177, state 12, "(((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!((phase[0]==DONE))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:177, state 12, "(1)"
+	_spin_nvr.tmp:185, state 20, "(!(!(inside[0])))"
+	_spin_nvr.tmp:185, state 20, "((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:190, state 28, "(!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING)))))"
+	_spin_nvr.tmp:190, state 28, "(1)"
+	_spin_nvr.tmp:195, state 40, "((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:195, state 40, "((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:195, state 40, "(!(!(inside[0])))"
+	_spin_nvr.tmp:195, state 40, "((!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING))))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:202, state 48, "(!(!(((phase[0]==LOADING)||(phase[0]==UNLOADING)))))"
+	_spin_nvr.tmp:202, state 48, "(1)"
+	_spin_nvr.tmp:207, state 52, "-end-"
+	(6 of 52 states)
+unreached in claim p07_no_restart_before_exit_1
+	_spin_nvr.tmp:211, state 12, "(((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!((phase[1]==DONE))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:211, state 12, "(((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!((phase[1]==DONE))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:211, state 12, "((!(!((phase[1]==DONE)))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:211, state 12, "(((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!((phase[1]==DONE))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:211, state 12, "(1)"
+	_spin_nvr.tmp:219, state 20, "(!(!(inside[1])))"
+	_spin_nvr.tmp:219, state 20, "((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:224, state 28, "(!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING)))))"
+	_spin_nvr.tmp:224, state 28, "(1)"
+	_spin_nvr.tmp:229, state 40, "((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:229, state 40, "((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:229, state 40, "(!(!(inside[1])))"
+	_spin_nvr.tmp:229, state 40, "((!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING))))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:236, state 48, "(!(!(((phase[1]==LOADING)||(phase[1]==UNLOADING)))))"
+	_spin_nvr.tmp:236, state 48, "(1)"
+	_spin_nvr.tmp:241, state 52, "-end-"
+	(6 of 52 states)
+unreached in claim p08_eventual_exit_0
+	_spin_nvr.tmp:245, state 5, "((!(!((phase[0]==DONE)))&&!(!(inside[0]))))"
+	_spin_nvr.tmp:245, state 5, "(1)"
+	_spin_nvr.tmp:250, state 10, "(!(!(inside[0])))"
+	_spin_nvr.tmp:252, state 13, "-end-"
+	(3 of 13 states)
+unreached in claim p08_eventual_exit_1
+	_spin_nvr.tmp:256, state 5, "((!(!((phase[1]==DONE)))&&!(!(inside[1]))))"
+	_spin_nvr.tmp:256, state 5, "(1)"
+	_spin_nvr.tmp:261, state 10, "(!(!(inside[1])))"
+	_spin_nvr.tmp:263, state 13, "-end-"
+	(3 of 13 states)
+unreached in claim p10_release_before_request_0
+	_spin_nvr.tmp:267, state 8, "((!(!(exited[0]))&&!((!(flag[0])&&!(new_request[0])))))"
+	_spin_nvr.tmp:267, state 8, "(((!(!(exited[0]))&&!(!(new_request[0])))&&!((!(flag[0])&&!(new_request[0])))))"
+	_spin_nvr.tmp:267, state 8, "(1)"
+	_spin_nvr.tmp:273, state 16, "(!((!(flag[0])&&!(new_request[0]))))"
+	_spin_nvr.tmp:273, state 16, "((!(!(new_request[0]))&&!((!(flag[0])&&!(new_request[0])))))"
+	_spin_nvr.tmp:278, state 20, "-end-"
+	(3 of 20 states)
+unreached in claim p10_release_before_request_1
+	_spin_nvr.tmp:282, state 8, "((!(!(exited[1]))&&!((!(flag[1])&&!(new_request[1])))))"
+	_spin_nvr.tmp:282, state 8, "(((!(!(exited[1]))&&!(!(new_request[1])))&&!((!(flag[1])&&!(new_request[1])))))"
+	_spin_nvr.tmp:282, state 8, "(1)"
+	_spin_nvr.tmp:288, state 16, "(!((!(flag[1])&&!(new_request[1]))))"
+	_spin_nvr.tmp:288, state 16, "((!(!(new_request[1]))&&!((!(flag[1])&&!(new_request[1])))))"
+	_spin_nvr.tmp:293, state 20, "-end-"
+	(3 of 20 states)
+
+pan: elapsed time 0 seconds

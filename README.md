@@ -15,6 +15,16 @@ python3 lab1/run.py
 
 Все 20 формул, пояснения и формат тестов: [lab1/README.md](lab1/README.md). Итоговый отчёт: [PDF](lab1/report/Lab1_Report.pdf), [Word](lab1/report/Lab1_Report.docx). Результаты полного запуска: **423 PASS, 0 FAIL, 0 ERROR**; [текстовый журнал](lab1/report/test_results.txt).
 
+## Лабораторная работа 2
+
+Вариант 7: **два манипулятора и общая станция, алгоритм Петерсона**. Начальная модель, цикл работы и 12 свойств по трём блокам: [lab2/README.md](lab2/README.md).
+
+Симуляция из корня репозитория:
+
+```bash
+spin -p -l -u100 lab2/model.pml
+```
+
 ## Инструменты
 
 - Python 3.10 или новее; сторонние Python-библиотеки не нужны.

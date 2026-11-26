@@ -1,0 +1,24 @@
+digraph ManipulatorCycle {
+    graph [rankdir=TB, bgcolor="white", fontname="Arial", fontsize=20,
+           label="Один манипулятор: от подхода до освобождения станции",
+           labelloc=t, pad=0.3, nodesep=0.35, ranksep=0.35];
+    node [shape=box, style="rounded,filled", fillcolor="white", color="#555555",
+          fontname="Arial", fontsize=16, margin="0.22,0.14", width=3.7];
+    edge [color="#666666", arrowsize=0.7];
+    approach [label="1. Подойти к станции"];
+    request [label="2. Запросить доступ\nПоднять свой флаг и уступить другому"];
+    waitAccess [label="3. Дождаться возможности войти\nПо алгоритму Петерсона"];
+    subgraph clusterWork {
+        label="Зона занята до полного выхода";
+        fontname="Arial"; fontsize=14;
+        color="#bbbbbb"; style="rounded,filled"; fillcolor="#f4f4f4";
+        enterZone [label="4. Войти в рабочую зону"];
+        operation [label="5. Выполнить одну операцию\nЗагрузить или выгрузить деталь"];
+        exitZone [label="6. Полностью выйти из зоны"];
+        enterZone -> operation -> exitZone;
+    }
+    release [label="7. Снять свой флаг\nОсвободить доступ для другого"];
+    repeatCycle [label="Начать следующий цикл", shape=ellipse, fillcolor="#f4f4f4"];
+    approach -> request -> waitAccess -> enterZone;
+    exitZone -> release -> repeatCycle;
+}

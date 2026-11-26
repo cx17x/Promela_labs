@@ -1,0 +1,96 @@
+{
+  "passed": 22,
+  "claims": [
+    {
+      "claim": "p04_request_before_entry_0",
+      "errors": 0
+    },
+    {
+      "claim": "p04_request_before_entry_1",
+      "errors": 0
+    },
+    {
+      "claim": "p02_no_starvation_0",
+      "errors": 0
+    },
+    {
+      "claim": "p02_no_starvation_1",
+      "errors": 0
+    },
+    {
+      "claim": "p03_progress",
+      "errors": 0
+    },
+    {
+      "claim": "p01_mutex",
+      "errors": 0
+    },
+    {
+      "claim": "p09_flag_held_0",
+      "errors": 0
+    },
+    {
+      "claim": "p09_flag_held_1",
+      "errors": 0
+    },
+    {
+      "claim": "p05_work_inside_0",
+      "errors": 0
+    },
+    {
+      "claim": "p05_work_inside_1",
+      "errors": 0
+    },
+    {
+      "claim": "p06_start_before_exit_0",
+      "errors": 0
+    },
+    {
+      "claim": "p06_start_before_exit_1",
+      "errors": 0
+    },
+    {
+      "claim": "p12_one_operation_kind_0",
+      "errors": 0
+    },
+    {
+      "claim": "p12_one_operation_kind_1",
+      "errors": 0
+    },
+    {
+      "claim": "p11_operation_finishes_0",
+      "errors": 0
+    },
+    {
+      "claim": "p11_operation_finishes_1",
+      "errors": 0
+    },
+    {
+      "claim": "p07_no_restart_before_exit_0",
+      "errors": 0
+    },
+    {
+      "claim": "p07_no_restart_before_exit_1",
+      "errors": 0
+    },
+    {
+      "claim": "p08_eventual_exit_0",
+      "errors": 0
+    },
+    {
+      "claim": "p08_eventual_exit_1",
+      "errors": 0
+    },
+    {
+      "claim": "p10_release_before_request_0",
+      "errors": 0
+    },
+    {
+      "claim": "p10_release_before_request_1",
+      "errors": 0
+    }
+  ],
+  "deadlock_errors": 0,
+  "model_sha256": "a31013bd66145348178067af54b069a134ab32f42513c6539e55c1a3b0d42403",
+  "properties_sha256": "7fc35e47313f8d6ed0a17566fd05f52be74960625be18fb58b832ab3dcb981d1"
+}

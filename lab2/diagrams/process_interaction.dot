@@ -1,0 +1,35 @@
+digraph ProcessInteraction {
+    graph [rankdir=TB, bgcolor="white", fontname="Arial", fontsize=20,
+           label="Два манипулятора: один работает, другой ждёт",
+           labelloc=t, pad=0.3, nodesep=0.75, ranksep=0.45];
+    node [shape=box, style="rounded,filled", fillcolor="white", color="#777777",
+          fontname="Arial", fontsize=16, margin="0.20,0.15", width=3.4];
+    edge [color="#999999", arrowsize=0.65];
+
+    h0 [label="Манипулятор 0", shape=plaintext, fontsize=19, group=left];
+    h1 [label="Манипулятор 1", shape=plaintext, fontsize=19, group=right];
+    a0 [label="Запрашивает доступ\nУступает манипулятору 1", group=left];
+    a1 [label="Пока снаружи\nЗапроса нет", fillcolor="#f4f4f4", group=right];
+    b0 [label="Его запрос остаётся активным", group=left];
+    b1 [label="Тоже запрашивает доступ\nПоследним уступает манипулятору 0", group=right];
+    c0 [label="Входит и работает на станции", fillcolor="#e5f0e7", group=left];
+    c1 [label="Ждёт снаружи\nПриоритет у манипулятора 0", fillcolor="#fff2d9", group=right];
+    d0 [label="Полностью выходит\nЗатем снимает свой флаг", fillcolor="#e8eef5", group=left];
+    d1 [label="Пока ждёт", fillcolor="#fff2d9", group=right];
+    e0 [label="Снаружи\nБольше не удерживает доступ", fillcolor="#f4f4f4", group=left];
+    e1 [label="Теперь входит и работает\nЧужой флаг опущен", fillcolor="#e5f0e7", group=right];
+    footer [shape=plaintext, fontsize=13,
+            label="Один возможный сценарий, а не все чередования действий.\nКаждый проверяет условие входа сам; отдельного супервизора нет."];
+
+    {rank=same; h0; h1;}
+    {rank=same; a0; a1;}
+    {rank=same; b0; b1;}
+    {rank=same; c0; c1;}
+    {rank=same; d0; d1;}
+    {rank=same; e0; e1;}
+    h0 -> h1 [style=invis];
+    h0 -> a0 -> b0 -> c0 -> d0 -> e0;
+    h1 -> a1 -> b1 -> c1 -> d1 -> e1;
+    e0 -> footer [style=invis];
+    e1 -> footer [style=invis];
+}

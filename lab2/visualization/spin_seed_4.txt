@@ -1,0 +1,352 @@
+ltl p04_request_before_entry_0: [] ((! (inside[0])) || (requested_visit[0]))
+ltl p04_request_before_entry_1: [] ((! (inside[1])) || (requested_visit[1]))
+ltl p02_no_starvation_0: [] ((! (request[0])) || (<> (inside[0])))
+ltl p02_no_starvation_1: [] ((! (request[1])) || (<> (inside[1])))
+ltl p03_progress: [] ((! ((request[0]) || (request[1]))) || (<> ((inside[0]) || (inside[1]))))
+ltl p01_mutex: [] (! ((inside[0]) && (inside[1])))
+ltl p09_flag_held_0: [] ((! (inside[0])) || (flag[0]))
+ltl p09_flag_held_1: [] ((! (inside[1])) || (flag[1]))
+ltl p05_work_inside_0: [] ((! (((phase[0]==LOADING)) || ((phase[0]==UNLOADING)))) || (inside[0]))
+ltl p05_work_inside_1: [] ((! (((phase[1]==LOADING)) || ((phase[1]==UNLOADING)))) || (inside[1]))
+ltl p06_start_before_exit_0: [] ((! (entered[0])) || ((inside[0]) U ((inside[0]) && (((phase[0]==LOADING)) || ((phase[0]==UNLOADING))))))
+ltl p06_start_before_exit_1: [] ((! (entered[1])) || ((inside[1]) U ((inside[1]) && (((phase[1]==LOADING)) || ((phase[1]==UNLOADING))))))
+ltl p12_one_operation_kind_0: [] (! (((phase[0]==LOADING)) && ((phase[0]==UNLOADING))))
+ltl p12_one_operation_kind_1: [] (! (((phase[1]==LOADING)) && ((phase[1]==UNLOADING))))
+ltl p11_operation_finishes_0: [] ((! (((phase[0]==LOADING)) || ((phase[0]==UNLOADING)))) || ((inside[0]) U ((inside[0]) && ((phase[0]==DONE)))))
+ltl p11_operation_finishes_1: [] ((! (((phase[1]==LOADING)) || ((phase[1]==UNLOADING)))) || ((inside[1]) U ((inside[1]) && ((phase[1]==DONE)))))
+ltl p07_no_restart_before_exit_0: [] ((! ((phase[0]==DONE))) || (([] (! (((phase[0]==LOADING)) || ((phase[0]==UNLOADING))))) || ((! (((phase[0]==LOADING)) || ((phase[0]==UNLOADING)))) U (! (inside[0])))))
+ltl p07_no_restart_before_exit_1: [] ((! ((phase[1]==DONE))) || (([] (! (((phase[1]==LOADING)) || ((phase[1]==UNLOADING))))) || ((! (((phase[1]==LOADING)) || ((phase[1]==UNLOADING)))) U (! (inside[1])))))
+ltl p08_eventual_exit_0: [] ((! ((phase[0]==DONE))) || (<> (! (inside[0]))))
+ltl p08_eventual_exit_1: [] ((! ((phase[1]==DONE))) || (<> (! (inside[1]))))
+ltl p10_release_before_request_0: [] ((! (exited[0])) || ((! (new_request[0])) U ((! (flag[0])) && (! (new_request[0])))))
+ltl p10_release_before_request_1: [] ((! (exited[1])) || ((! (new_request[1])) U ((! (flag[1])) && (! (new_request[1])))))
+      @FRAME|OUTSIDE|OUTSIDE|0|0|0|0|0
+              @FRAME|OUTSIDE|APPROACH|0|0|0|0|0
+          @FRAME|APPROACH|APPROACH|0|0|0|0|0
+          @FRAME|REQUESTING|APPROACH|1|0|0|0|0
+          @FRAME|WAITING|APPROACH|1|0|1|0|0
+          @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          robot=0 ENTER
+          @FRAME|LOADING|APPROACH|1|0|1|1|0
+          robot=0 LOAD
+          @FRAME|DONE|APPROACH|1|0|1|1|0
+              @FRAME|DONE|REQUESTING|1|1|1|1|0
+              @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|APPROACH|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|APPROACH|LOADING|0|1|0|0|1
+              robot=1 LOAD
+          @FRAME|APPROACH|LOADING|0|1|0|0|1
+          @FRAME|REQUESTING|DONE|1|1|0|0|1
+          @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+          @FRAME|ENTERED|OUTSIDE|1|0|1|1|0
+          robot=0 ENTER
+          @FRAME|UNLOADING|OUTSIDE|1|0|1|1|0
+          robot=0 UNLOAD
+          @FRAME|DONE|APPROACH|1|0|1|1|0
+              @FRAME|LEAVING|APPROACH|1|0|1|1|0
+          @FRAME|LEAVING|APPROACH|1|0|1|1|0
+          @FRAME|RELEASING|APPROACH|1|0|1|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|APPROACH|0|0|1|0|0
+          robot=0 RELEASE
+              @FRAME|OUTSIDE|REQUESTING|0|1|1|0|0
+              @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          @FRAME|APPROACH|WAITING|0|1|0|0|0
+              @FRAME|APPROACH|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|APPROACH|UNLOADING|0|1|0|0|1
+              robot=1 UNLOAD
+          @FRAME|REQUESTING|UNLOADING|1|1|0|0|1
+          @FRAME|WAITING|UNLOADING|1|1|1|0|1
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+              @FRAME|WAITING|APPROACH|1|0|1|0|0
+              @FRAME|WAITING|REQUESTING|1|1|1|0|0
+              @FRAME|WAITING|WAITING|1|1|0|0|0
+          @FRAME|ENTERED|WAITING|1|1|0|1|0
+          robot=0 ENTER
+          @FRAME|UNLOADING|WAITING|1|1|0|1|0
+          robot=0 UNLOAD
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|APPROACH|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|APPROACH|LOADING|0|1|0|0|1
+              robot=1 LOAD
+              @FRAME|APPROACH|DONE|0|1|0|0|1
+          @FRAME|APPROACH|DONE|0|1|0|0|1
+          @FRAME|REQUESTING|LEAVING|1|1|0|0|1
+          @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+              @FRAME|WAITING|APPROACH|1|0|1|0|0
+              @FRAME|WAITING|REQUESTING|1|1|1|0|0
+              @FRAME|WAITING|WAITING|1|1|0|0|0
+          @FRAME|ENTERED|WAITING|1|1|0|1|0
+          robot=0 ENTER
+          @FRAME|LOADING|WAITING|1|1|0|1|0
+          robot=0 LOAD
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|OUTSIDE|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|OUTSIDE|UNLOADING|0|1|0|0|1
+              robot=1 UNLOAD
+          @FRAME|APPROACH|UNLOADING|0|1|0|0|1
+          @FRAME|REQUESTING|UNLOADING|1|1|0|0|1
+          @FRAME|WAITING|UNLOADING|1|1|1|0|1
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+              @FRAME|WAITING|APPROACH|1|0|1|0|0
+          @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          robot=0 ENTER
+              @FRAME|ENTERED|REQUESTING|1|1|1|1|0
+              @FRAME|ENTERED|WAITING|1|1|0|1|0
+          @FRAME|LOADING|WAITING|1|1|0|1|0
+          robot=0 LOAD
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|OUTSIDE|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|OUTSIDE|UNLOADING|0|1|0|0|1
+              robot=1 UNLOAD
+          @FRAME|APPROACH|DONE|0|1|0|0|1
+          @FRAME|REQUESTING|DONE|1|1|0|0|1
+          @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+          @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          robot=0 ENTER
+              @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          @FRAME|UNLOADING|APPROACH|1|0|1|1|0
+          robot=0 UNLOAD
+              @FRAME|UNLOADING|REQUESTING|1|1|1|1|0
+              @FRAME|UNLOADING|WAITING|1|1|0|1|0
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|APPROACH|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+          @FRAME|APPROACH|ENTERED|0|1|0|0|1
+              @FRAME|APPROACH|LOADING|0|1|0|0|1
+              robot=1 LOAD
+          @FRAME|REQUESTING|LOADING|1|1|0|0|1
+          @FRAME|WAITING|LOADING|1|1|1|0|1
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+              @FRAME|WAITING|APPROACH|1|0|1|0|0
+          @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          robot=0 ENTER
+          @FRAME|LOADING|APPROACH|1|0|1|1|0
+          robot=0 LOAD
+              @FRAME|DONE|REQUESTING|1|1|1|1|0
+              @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+          @FRAME|APPROACH|WAITING|0|1|0|0|0
+          @FRAME|REQUESTING|WAITING|1|1|0|0|0
+          @FRAME|WAITING|WAITING|1|1|1|0|0
+              @FRAME|WAITING|ENTERED|1|1|1|0|1
+              robot=1 ENTER
+              @FRAME|WAITING|LOADING|1|1|1|0|1
+              robot=1 LOAD
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+          @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          robot=0 ENTER
+          @FRAME|LOADING|APPROACH|1|0|1|1|0
+          robot=0 LOAD
+              @FRAME|LOADING|APPROACH|1|0|1|1|0
+              @FRAME|DONE|REQUESTING|1|1|1|1|0
+              @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+          @FRAME|APPROACH|WAITING|0|1|0|0|0
+          @FRAME|REQUESTING|WAITING|1|1|0|0|0
+          @FRAME|WAITING|WAITING|1|1|1|0|0
+              @FRAME|WAITING|ENTERED|1|1|1|0|1
+              robot=1 ENTER
+              @FRAME|WAITING|LOADING|1|1|1|0|1
+              robot=1 LOAD
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+          @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          robot=0 ENTER
+          @FRAME|UNLOADING|APPROACH|1|0|1|1|0
+          robot=0 UNLOAD
+              @FRAME|UNLOADING|APPROACH|1|0|1|1|0
+              @FRAME|UNLOADING|REQUESTING|1|1|1|1|0
+              @FRAME|UNLOADING|WAITING|1|1|0|1|0
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+          @FRAME|APPROACH|WAITING|0|1|0|0|0
+          @FRAME|REQUESTING|WAITING|1|1|0|0|0
+          @FRAME|WAITING|WAITING|1|1|1|0|0
+              @FRAME|WAITING|ENTERED|1|1|1|0|1
+              robot=1 ENTER
+              @FRAME|WAITING|UNLOADING|1|1|1|0|1
+              robot=1 UNLOAD
+              @FRAME|WAITING|DONE|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+              @FRAME|WAITING|APPROACH|1|0|1|0|0
+              @FRAME|WAITING|REQUESTING|1|1|1|0|0
+              @FRAME|WAITING|WAITING|1|1|0|0|0
+          @FRAME|ENTERED|WAITING|1|1|0|1|0
+          robot=0 ENTER
+          @FRAME|UNLOADING|WAITING|1|1|0|1|0
+          robot=0 UNLOAD
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|OUTSIDE|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|OUTSIDE|UNLOADING|0|1|0|0|1
+              robot=1 UNLOAD
+              @FRAME|APPROACH|DONE|0|1|0|0|1
+          @FRAME|APPROACH|DONE|0|1|0|0|1
+              @FRAME|APPROACH|LEAVING|0|1|0|0|1
+          @FRAME|REQUESTING|LEAVING|1|1|0|0|1
+          @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+          @FRAME|ENTERED|APPROACH|1|0|1|1|0
+          robot=0 ENTER
+              @FRAME|ENTERED|APPROACH|1|0|1|1|0
+              @FRAME|ENTERED|REQUESTING|1|1|1|1|0
+              @FRAME|ENTERED|WAITING|1|1|0|1|0
+          @FRAME|LOADING|WAITING|1|1|0|1|0
+          robot=0 LOAD
+          @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|OUTSIDE|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|OUTSIDE|LOADING|0|1|0|0|1
+              robot=1 LOAD
+              @FRAME|OUTSIDE|DONE|0|1|0|0|1
+          @FRAME|APPROACH|LEAVING|0|1|0|0|1
+          @FRAME|REQUESTING|LEAVING|1|1|0|0|1
+          @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|LEAVING|1|1|1|0|1
+              @FRAME|WAITING|RELEASING|1|1|1|0|0
+              robot=1 EXIT
+              @FRAME|WAITING|OUTSIDE|1|0|1|0|0
+              robot=1 RELEASE
+          @FRAME|ENTERED|OUTSIDE|1|0|1|1|0
+          robot=0 ENTER
+          @FRAME|LOADING|OUTSIDE|1|0|1|1|0
+          robot=0 LOAD
+          @FRAME|DONE|APPROACH|1|0|1|1|0
+              @FRAME|DONE|APPROACH|1|0|1|1|0
+              @FRAME|DONE|REQUESTING|1|1|1|1|0
+              @FRAME|DONE|WAITING|1|1|0|1|0
+          @FRAME|LEAVING|WAITING|1|1|0|1|0
+          @FRAME|RELEASING|WAITING|1|1|0|0|0
+          robot=0 EXIT
+          @FRAME|OUTSIDE|WAITING|0|1|0|0|0
+          robot=0 RELEASE
+              @FRAME|OUTSIDE|ENTERED|0|1|0|0|1
+              robot=1 ENTER
+              @FRAME|OUTSIDE|LOADING|0|1|0|0|1
+-------------
+depth-limit (-u900 steps) reached
+#processes: 3
+		phase[0] = OUTSIDE
+		phase[1] = LOADING
+		flag[0] = 0
+		flag[1] = 1
+		turn = 0
+		request[0] = 0
+		request[1] = 0
+		inside[0] = 0
+		inside[1] = 1
+		requested_visit[0] = 0
+		requested_visit[1] = 1
+		entered[0] = 0
+		entered[1] = 1
+		exited[0] = 0
+		exited[1] = 0
+		new_request[0] = 0
+		new_request[1] = 0
+900:	proc  2 (Manipulator:1) model.pml:64 (state 25)
+900:	proc  1 (Manipulator:1) model.pml:25 (state 52)
+900:	proc  0 (:init::1) model.pml:108 (state 7) <valid end state>
+3 processes created

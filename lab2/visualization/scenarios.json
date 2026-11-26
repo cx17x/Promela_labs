@@ -1,0 +1,4525 @@
+{
+  "source": "SPIN simulation of instrumented temporary model.pml",
+  "model_sha256": "a31013bd66145348178067af54b069a134ab32f42513c6539e55c1a3b0d42403",
+  "bounded": true,
+  "scenarios": [
+    {
+      "name": "Сценарий 1 · первым входит 1",
+      "seed": 1,
+      "frames": [
+        {
+          "phase": [
+            "OUTSIDE",
+            "OUTSIDE"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "APPROACH"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "REQUESTING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "LOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "DONE"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "LEAVING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "UNLOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Сценарий 2 · первым входит 0",
+      "seed": 4,
+      "frames": [
+        {
+          "phase": [
+            "OUTSIDE",
+            "OUTSIDE"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "APPROACH"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "APPROACH"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "LOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "APPROACH"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "REQUESTING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "UNLOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "LOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "DONE"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "UNLOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "UNLOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "UNLOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "DONE"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "LOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "LOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Сценарий 3 · первым входит 0",
+      "seed": 5,
+      "frames": [
+        {
+          "phase": [
+            "OUTSIDE",
+            "OUTSIDE"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "OUTSIDE"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "LOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "DONE"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "LEAVING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "APPROACH"
+          ],
+          "flag": [
+            0,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "REQUESTING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "UNLOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "UNLOADING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "APPROACH",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "REQUESTING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "ENTERED"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "UNLOADING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "DONE"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "LEAVING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            1
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "RELEASING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "OUTSIDE"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "WAITING",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "APPROACH"
+          ],
+          "flag": [
+            1,
+            0
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "REQUESTING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 1,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "ENTERED",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LOADING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "DONE",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "LEAVING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            1,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "RELEASING",
+            "WAITING"
+          ],
+          "flag": [
+            1,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "WAITING"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            0
+          ]
+        },
+        {
+          "phase": [
+            "OUTSIDE",
+            "ENTERED"
+          ],
+          "flag": [
+            0,
+            1
+          ],
+          "turn": 0,
+          "inside": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}
